@@ -35,7 +35,7 @@
 
 ## Featured projects
 
-- **Sekka** (ITI graduation project): a ride-hailing platform built with ASP.NET Core MVC, EF Core, SQL Server and ASP.NET Core Identity. N-Tier architecture, real-time ride booking and driver dispatch with SignalR, role-based authorization (Passengers, Drivers, Admins, Super Admins), Google OAuth, and an AI-powered complaint summarization feature for admins.
+- **[Sekka](https://github.com/mahmoudali20/Sekka-Project)** (ITI graduation project): a ride-hailing platform built with ASP.NET Core MVC, EF Core, SQL Server and ASP.NET Core Identity. N-Tier architecture, real-time ride booking and driver dispatch with SignalR, role-based authorization (Passengers, Drivers, Admins, Super Admins), Google OAuth, and an AI-powered complaint summarization feature for admins.
 - **[TicketFlow](https://github.com/AbanoubNassif/TicketFlow)**: a ticketing app in C# built to learn, using Firebase and email sending. Runs locally.
 - **BeSavior**: a sales CRM I built on my own with Flutter and Firebase. Private repository.
 - **[DEPI Machine Learning Project](https://github.com/AbanoubNassif/DEPI-Project)**: a machine learning project in Python (Jupyter Notebook) from the DEPI program.
